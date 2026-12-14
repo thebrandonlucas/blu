@@ -33,12 +33,8 @@ There's still a long way to go from this, we haven't even cracked the UX of simp
 
 ---
 
-Once upon a time, we collectively dreamed of reaching the stars. We collectively decided to aim up into the limitlessness of the ocean of stars above. We did this with space, with planes, with computers, 
+Once upon a time, we collectively dreamed of reaching the stars. In so doing, we reached the moon; and now forever after human beings can classify themselves as _star sailors_, _astro_ _nautes_.
 
-We reached the moon. Forever after human beings can classify themselves as _star sailors_, _astro_ _nauta_'s.
-
-Now and forever after we know that we can achieve things that we previously imagined were mere dreams. They need not be. Ask yourself, if we can touch the moon, how much better can the computer be? What dreams can we rediscover and revive, to maximize their potential, and thus our own?
-
-My excitement for this idea stems from this, that this foundational tweak in our method of using computers -- of reproducibility; determinism -- can and will fundamentally change what we can do with them for the better.
+Now and forever after we know we can achieve things we thought mere dreams. They need not be.
 
 If we can sail the stars, why then can't we "reproduce the world"?
